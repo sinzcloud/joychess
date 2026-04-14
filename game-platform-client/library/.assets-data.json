@@ -1,0 +1,626 @@
+{
+  "635ee9e8-0e6b-4814-a381-51606773d221": {
+    "url": "db://assets/core",
+    "value": {},
+    "versionCode": 1
+  },
+  "4a11d93e-fd68-444a-9c9f-815828c73077": {
+    "url": "db://assets/games",
+    "value": {},
+    "versionCode": 1
+  },
+  "112cba3d-bcfd-4a73-86c7-913b89b3590e": {
+    "url": "db://assets/lobby",
+    "value": {},
+    "versionCode": 1
+  },
+  "4bd6365d-dabd-464c-b002-1b50641a2fb0": {
+    "url": "db://assets/core/event",
+    "value": {},
+    "versionCode": 1
+  },
+  "f3a690c7-fd65-4f2b-9ac9-bcc55341b903": {
+    "url": "db://assets/core/manager",
+    "value": {},
+    "versionCode": 1
+  },
+  "a96f5ebb-5f1b-4250-bcfb-a68ff3a78151": {
+    "url": "db://assets/core/net",
+    "value": {},
+    "versionCode": 1
+  },
+  "17589f19-806e-48ad-9c33-eac53775d8ec": {
+    "url": "db://assets/core/protocol",
+    "value": {},
+    "versionCode": 1
+  },
+  "83d399e5-1d33-43dc-8742-7bb4e756c876": {
+    "url": "db://assets/games/ddz",
+    "value": {},
+    "versionCode": 1
+  },
+  "8ff5fa2c-61ef-4ab7-a6c0-714fdfa1ca02": {
+    "url": "db://assets/lobby/script",
+    "value": {},
+    "versionCode": 1
+  },
+  "922d5691-5b3e-4527-8f5b-0b9b2b4411bc": {
+    "url": "db://assets/games/ddz/script",
+    "value": {},
+    "versionCode": 1
+  },
+  "a4cba16d-19b3-4fd9-a3a2-24bfd3b60df9": {
+    "url": "db://assets/core/event/EventBus.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "08c9bfa6-318c-43ae-b285-3a180cd6a5a1": {
+    "url": "db://assets/core/manager/BundleManager.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "1b76bbf7-eb59-45d1-ab65-a044759f17aa": {
+    "url": "db://assets/core/manager/SceneManager.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "3cb4dcb0-3bfd-4d49-8dbf-6e46552a1198": {
+    "url": "db://assets/core/net/NetMsg.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "28effbf5-032e-4917-867c-cbb3909655d4": {
+    "url": "db://assets/core/net/SocketManager.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "7c52abb3-cda0-487b-bf79-10a6184ef16e": {
+    "url": "db://assets/core/protocol/Cmd.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "e00add90-6213-4143-94e2-f1450005e4f3": {
+    "url": "db://assets/core/protocol/GameId.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "bf861f96-6286-422b-aa0c-dcf3dde7ff6f": {
+    "url": "db://assets/lobby/script/LobbyController.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "1d7eddc0-431a-4b60-985c-c3df04faeb3c": {
+    "url": "db://assets/games/ddz/script/CardItem.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "f9cb55c9-6efc-4657-a384-77a8d22720c1": {
+    "url": "db://assets/games/ddz/script/DdzController.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "7d9b68a6-85d9-45e0-981c-faf95fd3cc9b": {
+    "url": "db://assets/lobby/scene",
+    "value": {},
+    "versionCode": 1
+  },
+  "4bf0edcb-f693-4c78-9481-abe3251f4845": {
+    "url": "db://assets/lobby/scene/LobbyScene.scene",
+    "value": {
+      "depends": [
+        "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+        "544e49d6-3f05-4fa8-9a9e-091f98fc2ce8@f9941",
+        "951249e0-9f16-456d-8b85-a6ca954da16b@f9941",
+        "bd1bcaba-bd7d-4a71-b143-997c882383e4@f9941",
+        "d032ac98-05e1-4090-88bb-eb640dcb5fc1@b47c0",
+        "6f01cf7f-81bf-4a7e-bd5d-0afc19696480@b47c0"
+      ],
+      "dependScripts": [
+        "bf861f96-6286-422b-aa0c-dcf3dde7ff6f"
+      ]
+    },
+    "versionCode": 2
+  },
+  "7356c380-02e0-4d2b-bb60-ed240ac26e4f": {
+    "url": "db://assets/games/ddz/scene",
+    "value": {},
+    "versionCode": 1
+  },
+  "e2d64252-13bb-4457-af33-32706f4144e8": {
+    "url": "db://assets/games/ddz/scene/DdzScene.scene",
+    "value": {
+      "depends": [
+        "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+        "544e49d6-3f05-4fa8-9a9e-091f98fc2ce8@f9941",
+        "951249e0-9f16-456d-8b85-a6ca954da16b@f9941",
+        "ca5bfc11-b90a-4471-a56d-2868a29db7c2",
+        "d032ac98-05e1-4090-88bb-eb640dcb5fc1@b47c0",
+        "6f01cf7f-81bf-4a7e-bd5d-0afc19696480@b47c0"
+      ],
+      "dependScripts": [
+        "f9cb55c9-6efc-4657-a384-77a8d22720c1"
+      ]
+    },
+    "versionCode": 2
+  },
+  "1658773d-ac46-4f8c-b6cd-d8da14223ce2": {
+    "url": "db://assets/games/ddz/prefab",
+    "value": {},
+    "versionCode": 1
+  },
+  "ca5bfc11-b90a-4471-a56d-2868a29db7c2": {
+    "url": "db://assets/games/ddz/prefab/Card.prefab",
+    "value": {
+      "depends": [
+        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941"
+      ],
+      "dependScripts": [
+        "1d7eddc0-431a-4b60-985c-c3df04faeb3c"
+      ]
+    },
+    "versionCode": 2
+  },
+  "e56ac4ef-5d77-478f-96e5-dc8006f78ad4": {
+    "url": "db://assets/login/script/LoginController.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "0b604167-26c5-48f9-987e-0c6d4d01d194": {
+    "url": "db://assets/settlement/script/SettlementController.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "a04a32a5-3b18-4e4e-a40a-fe4d4f7c64cc": {
+    "url": "db://assets/login",
+    "value": {},
+    "versionCode": 1
+  },
+  "8286ab3a-61ef-4836-9597-5b7742f40a3a": {
+    "url": "db://assets/login/scene",
+    "value": {},
+    "versionCode": 1
+  },
+  "24274135-731b-4077-8b00-9070a30c125c": {
+    "url": "db://assets/login/script",
+    "value": {},
+    "versionCode": 1
+  },
+  "a66cec5e-7563-4e1a-b409-5419bc62b23e": {
+    "url": "db://assets/settlement",
+    "value": {},
+    "versionCode": 1
+  },
+  "6720ecc6-bcaf-4df1-9f70-734578c2a1a4": {
+    "url": "db://assets/settlement/scene",
+    "value": {},
+    "versionCode": 1
+  },
+  "c687ecc5-b3c3-42c8-a5dc-ea90c4ac5543": {
+    "url": "db://assets/settlement/script",
+    "value": {},
+    "versionCode": 1
+  },
+  "db3458bb-16d7-4df1-90da-4891ebe25d16": {
+    "url": "db://assets/login/scene/LoginScene.scene",
+    "value": {
+      "depends": [
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@5c348",
+        "98c963a5-6861-4f6f-a48e-0c66ce09b98a@f9941",
+        "bd1bcaba-bd7d-4a71-b143-997c882383e4@f9941",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@42fb9",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@90c81",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@2c5f6",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@f5f5c",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@e9d12",
+        "6bb186a2-36e3-40b7-b619-ad2a6edf172e",
+        "d032ac98-05e1-4090-88bb-eb640dcb5fc1@b47c0",
+        "6f01cf7f-81bf-4a7e-bd5d-0afc19696480@b47c0"
+      ],
+      "dependScripts": [
+        "e56ac4ef-5d77-478f-96e5-dc8006f78ad4"
+      ]
+    },
+    "versionCode": 2
+  },
+  "8e51315a-6e07-49b5-86bd-8af43534223b": {
+    "url": "db://assets/settlement/scene/SettlementScene.scene",
+    "value": {
+      "depends": [
+        "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+        "544e49d6-3f05-4fa8-9a9e-091f98fc2ce8@f9941",
+        "951249e0-9f16-456d-8b85-a6ca954da16b@f9941",
+        "d032ac98-05e1-4090-88bb-eb640dcb5fc1@b47c0",
+        "6f01cf7f-81bf-4a7e-bd5d-0afc19696480@b47c0"
+      ],
+      "dependScripts": [
+        "0b604167-26c5-48f9-987e-0c6d4d01d194"
+      ]
+    },
+    "versionCode": 2
+  },
+  "00870a36-fc66-4a9e-8741-151d077f3112": {
+    "url": "db://assets/core/model/GameState.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "681fefe8-a619-4aa4-b0d5-6c9e9e375153": {
+    "url": "db://assets/core/model",
+    "value": {},
+    "versionCode": 1
+  },
+  "d10a0868-5aec-44a1-83ea-57730caa79b5": {
+    "url": "db://assets/ui",
+    "value": {},
+    "versionCode": 1
+  },
+  "8097af9a-b3ad-4519-8b31-ad9d2afad9f4": {
+    "url": "db://assets/ui/beimi-3.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529": {
+    "url": "db://assets/ui/beimi-3.plist",
+    "value": {
+      "depends": [
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c869a",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c30fb",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c86cc",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@e7223",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@a795c",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@e7d45",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@116ec",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@855b3",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c959d",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@4ce76",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@d6710",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@6422a",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@cdab0",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c10f9",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@a8656",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@979f3",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@cb4df",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@5c348",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@4c659",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@42fb9",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@90c81",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@f5f5c",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@34d88",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@e9d12",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@2c5f6"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c869a": {
+    "url": "db://assets/ui/beimi-3.plist@c869a",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c30fb": {
+    "url": "db://assets/ui/beimi-3.plist@c30fb",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@d6710": {
+    "url": "db://assets/ui/beimi-3.plist@d6710",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@6422a": {
+    "url": "db://assets/ui/beimi-3.plist@6422a",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8097af9a-b3ad-4519-8b31-ad9d2afad9f4@6c48a": {
+    "url": "db://assets/ui/beimi-3.png@6c48a",
+    "value": {
+      "depends": [
+        "8097af9a-b3ad-4519-8b31-ad9d2afad9f4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@cdab0": {
+    "url": "db://assets/ui/beimi-3.plist@cdab0",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c10f9": {
+    "url": "db://assets/ui/beimi-3.plist@c10f9",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@a8656": {
+    "url": "db://assets/ui/beimi-3.plist@a8656",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@979f3": {
+    "url": "db://assets/ui/beimi-3.plist@979f3",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@cb4df": {
+    "url": "db://assets/ui/beimi-3.plist@cb4df",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c86cc": {
+    "url": "db://assets/ui/beimi-3.plist@c86cc",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@e7223": {
+    "url": "db://assets/ui/beimi-3.plist@e7223",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@a795c": {
+    "url": "db://assets/ui/beimi-3.plist@a795c",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@e7d45": {
+    "url": "db://assets/ui/beimi-3.plist@e7d45",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@116ec": {
+    "url": "db://assets/ui/beimi-3.plist@116ec",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@855b3": {
+    "url": "db://assets/ui/beimi-3.plist@855b3",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c959d": {
+    "url": "db://assets/ui/beimi-3.plist@c959d",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@4ce76": {
+    "url": "db://assets/ui/beimi-3.plist@4ce76",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@5c348": {
+    "url": "db://assets/ui/beimi-3.plist@5c348",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@4c659": {
+    "url": "db://assets/ui/beimi-3.plist@4c659",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@42fb9": {
+    "url": "db://assets/ui/beimi-3.plist@42fb9",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@90c81": {
+    "url": "db://assets/ui/beimi-3.plist@90c81",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@f5f5c": {
+    "url": "db://assets/ui/beimi-3.plist@f5f5c",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@34d88": {
+    "url": "db://assets/ui/beimi-3.plist@34d88",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@e9d12": {
+    "url": "db://assets/ui/beimi-3.plist@e9d12",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fff3046e-b611-4fcb-a6b2-e61ff03bf529@2c5f6": {
+    "url": "db://assets/ui/beimi-3.plist@2c5f6",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d": {
+    "url": "db://assets/ui/beimi-3.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a": {
+    "url": "db://assets/ui/beimi-3.png@6c48a",
+    "value": {
+      "depends": [
+        "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a402396a-9425-4bf0-957a-e071068ac1dc": {
+    "url": "db://assets/login/script/BtnScale.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "98c963a5-6861-4f6f-a48e-0c66ce09b98a": {
+    "url": "db://assets/ui/LOGO2.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "98c963a5-6861-4f6f-a48e-0c66ce09b98a@6c48a": {
+    "url": "db://assets/ui/LOGO2.png@6c48a",
+    "value": {
+      "depends": [
+        "98c963a5-6861-4f6f-a48e-0c66ce09b98a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "98c963a5-6861-4f6f-a48e-0c66ce09b98a@f9941": {
+    "url": "db://assets/ui/LOGO2.png@f9941",
+    "value": {
+      "depends": [
+        "98c963a5-6861-4f6f-a48e-0c66ce09b98a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6bb186a2-36e3-40b7-b619-ad2a6edf172e": {
+    "url": "db://assets/login/prefab/pf_loading.prefab",
+    "value": {
+      "depends": [
+        "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca@f9941",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c869a",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@4ce76",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c30fb",
+        "2a5a456a-6537-4152-aa0b-7dc700449ded"
+      ],
+      "dependScripts": []
+    },
+    "versionCode": 2
+  },
+  "2e81c0d6-4061-46de-83e3-341afa272426": {
+    "url": "db://assets/login/prefab",
+    "value": {},
+    "versionCode": 1
+  },
+  "f89fe4a7-1579-4577-adad-6ff8038a5dbf": {
+    "url": "db://assets/ui/animation.anim",
+    "value": {},
+    "versionCode": 2
+  },
+  "1d8a44d4-a306-4b34-b40d-e1069ef119d1": {
+    "url": "db://assets/login/animations",
+    "value": {},
+    "versionCode": 1
+  },
+  "2a5a456a-6537-4152-aa0b-7dc700449ded": {
+    "url": "db://assets/login/animations/anim_loading.anim",
+    "value": {
+      "depends": [
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c86cc",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@e7223",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@a795c",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@e7d45",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@116ec",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@855b3",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c959d",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@4ce76",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@d6710",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@6422a",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@cdab0",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@c10f9",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@a8656",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@979f3",
+        "fff3046e-b611-4fcb-a6b2-e61ff03bf529@cb4df"
+      ]
+    },
+    "versionCode": 2
+  }
+}

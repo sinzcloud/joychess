@@ -1,0 +1,335 @@
+{
+  "version": "1.0.1",
+  "map": {
+    "core": {
+      "time": 1775872804820.4187,
+      "uuid": "635ee9e8-0e6b-4814-a381-51606773d221"
+    },
+    "games": {
+      "time": 1775726061785.3457,
+      "uuid": "4a11d93e-fd68-444a-9c9f-815828c73077"
+    },
+    "lobby": {
+      "time": 1775728405018.48,
+      "uuid": "112cba3d-bcfd-4a73-86c7-913b89b3590e"
+    },
+    "core\\event": {
+      "time": 1775726061788.422,
+      "uuid": "4bd6365d-dabd-464c-b002-1b50641a2fb0"
+    },
+    "core\\manager": {
+      "time": 1775726061791.6326,
+      "uuid": "f3a690c7-fd65-4f2b-9ac9-bcc55341b903"
+    },
+    "core\\net": {
+      "time": 1775726061791.6326,
+      "uuid": "a96f5ebb-5f1b-4250-bcfb-a68ff3a78151"
+    },
+    "core\\protocol": {
+      "time": 1775726061793.6616,
+      "uuid": "17589f19-806e-48ad-9c33-eac53775d8ec"
+    },
+    "games\\ddz": {
+      "time": 1775729482513.3206,
+      "uuid": "83d399e5-1d33-43dc-8742-7bb4e756c876"
+    },
+    "lobby\\script": {
+      "time": 1775835430225.7012,
+      "uuid": "8ff5fa2c-61ef-4ab7-a6c0-714fdfa1ca02"
+    },
+    "games\\ddz\\script": {
+      "time": 1775835466615.2368,
+      "uuid": "922d5691-5b3e-4527-8f5b-0b9b2b4411bc"
+    },
+    "core\\event\\EventBus.ts": {
+      "time": 1775872354073.992,
+      "uuid": "a4cba16d-19b3-4fd9-a3a2-24bfd3b60df9"
+    },
+    "core\\manager\\BundleManager.ts": {
+      "time": 1775692408000,
+      "uuid": "08c9bfa6-318c-43ae-b285-3a180cd6a5a1"
+    },
+    "core\\manager\\SceneManager.ts": {
+      "time": 1775692408000,
+      "uuid": "1b76bbf7-eb59-45d1-ab65-a044759f17aa"
+    },
+    "core\\net\\NetMsg.ts": {
+      "time": 1775692408000,
+      "uuid": "3cb4dcb0-3bfd-4d49-8dbf-6e46552a1198"
+    },
+    "core\\net\\SocketManager.ts": {
+      "time": 1775872683185.719,
+      "uuid": "28effbf5-032e-4917-867c-cbb3909655d4"
+    },
+    "core\\protocol\\Cmd.ts": {
+      "time": 1775834463941.5112,
+      "uuid": "7c52abb3-cda0-487b-bf79-10a6184ef16e"
+    },
+    "core\\protocol\\GameId.ts": {
+      "time": 1775692408000,
+      "uuid": "e00add90-6213-4143-94e2-f1450005e4f3"
+    },
+    "lobby\\script\\LobbyController.ts": {
+      "time": 1775735662243.077,
+      "uuid": "bf861f96-6286-422b-aa0c-dcf3dde7ff6f"
+    },
+    "games\\ddz\\script\\CardItem.ts": {
+      "time": 1775692408000,
+      "uuid": "1d7eddc0-431a-4b60-985c-c3df04faeb3c"
+    },
+    "games\\ddz\\script\\DdzController.ts": {
+      "time": 1775875252201.3718,
+      "uuid": "f9cb55c9-6efc-4657-a384-77a8d22720c1"
+    },
+    "core.meta": {
+      "time": 1775726061800.1472
+    },
+    "games.meta": {
+      "time": 1775904546320.602
+    },
+    "lobby.meta": {
+      "time": 1775867848320.7437
+    },
+    "core\\event.meta": {
+      "time": 1775726061803.9612
+    },
+    "core\\manager.meta": {
+      "time": 1775726061803.9612
+    },
+    "core\\net.meta": {
+      "time": 1775726061806.533
+    },
+    "core\\protocol.meta": {
+      "time": 1775726061806.533
+    },
+    "games\\ddz.meta": {
+      "time": 1775730302008.6013
+    },
+    "lobby\\script.meta": {
+      "time": 1775726061810.5457
+    },
+    "games\\ddz\\script.meta": {
+      "time": 1775726061813.5562
+    },
+    "core\\event\\EventBus.ts.meta": {
+      "time": 1775726061819.0566
+    },
+    "core\\manager\\BundleManager.ts.meta": {
+      "time": 1775726061819.0566
+    },
+    "core\\manager\\SceneManager.ts.meta": {
+      "time": 1775726061819.0566
+    },
+    "core\\net\\NetMsg.ts.meta": {
+      "time": 1775726061819.0566
+    },
+    "core\\net\\SocketManager.ts.meta": {
+      "time": 1775726061819.0566
+    },
+    "core\\protocol\\Cmd.ts.meta": {
+      "time": 1775726061828.0789
+    },
+    "core\\protocol\\GameId.ts.meta": {
+      "time": 1775726061828.0789
+    },
+    "lobby\\script\\LobbyController.ts.meta": {
+      "time": 1775726061829.5945
+    },
+    "games\\ddz\\script\\CardItem.ts.meta": {
+      "time": 1775726061829.5945
+    },
+    "games\\ddz\\script\\DdzController.ts.meta": {
+      "time": 1775726061829.5945
+    },
+    "lobby\\scene.meta": {
+      "time": 1775728383041.823
+    },
+    "lobby\\scene": {
+      "time": 1775728422819.8362,
+      "uuid": "7d9b68a6-85d9-45e0-981c-faf95fd3cc9b"
+    },
+    "lobby\\scene\\LobbyScene.scene.meta": {
+      "time": 1775728422823.1643
+    },
+    "lobby\\scene\\LobbyScene.scene": {
+      "time": 1775833752647.3655,
+      "uuid": "4bf0edcb-f693-4c78-9481-abe3251f4845"
+    },
+    "games\\ddz\\scene.meta": {
+      "time": 1775728581170.7107
+    },
+    "games\\ddz\\scene": {
+      "time": 1775728587519.9727,
+      "uuid": "7356c380-02e0-4d2b-bb60-ed240ac26e4f"
+    },
+    "games\\ddz\\scene\\DdzScene.scene.meta": {
+      "time": 1775728587522.4739
+    },
+    "games\\ddz\\scene\\DdzScene.scene": {
+      "time": 1775875615673.9248,
+      "uuid": "e2d64252-13bb-4457-af33-32706f4144e8"
+    },
+    "games\\ddz\\prefab.meta": {
+      "time": 1775729482515.3198
+    },
+    "games\\ddz\\prefab": {
+      "time": 1775729496156.0156,
+      "uuid": "1658773d-ac46-4f8c-b6cd-d8da14223ce2"
+    },
+    "games\\ddz\\prefab\\Card.prefab.meta": {
+      "time": 1775869164996.8535
+    },
+    "games\\ddz\\prefab\\Card.prefab": {
+      "time": 1775875716676.59,
+      "uuid": "ca5bfc11-b90a-4471-a56d-2868a29db7c2"
+    },
+    "login.meta": {
+      "time": 1775867857398.7188
+    },
+    "login": {
+      "time": 1775908340876.1755,
+      "uuid": "a04a32a5-3b18-4e4e-a40a-fe4d4f7c64cc"
+    },
+    "login\\scene.meta": {
+      "time": 1775835390435.296
+    },
+    "login\\scene": {
+      "time": 1775835443612.4868,
+      "uuid": "8286ab3a-61ef-4836-9597-5b7742f40a3a"
+    },
+    "login\\script.meta": {
+      "time": 1775835396769.0144
+    },
+    "login\\script": {
+      "time": 1775889879228.219,
+      "uuid": "24274135-731b-4077-8b00-9070a30c125c"
+    },
+    "settlement.meta": {
+      "time": 1775869195995.2812
+    },
+    "settlement": {
+      "time": 1775835418312.3413,
+      "uuid": "a66cec5e-7563-4e1a-b409-5419bc62b23e"
+    },
+    "settlement\\scene.meta": {
+      "time": 1775835412497.8044
+    },
+    "settlement\\scene": {
+      "time": 1775835479337.92,
+      "uuid": "6720ecc6-bcaf-4df1-9f70-734578c2a1a4"
+    },
+    "settlement\\script.meta": {
+      "time": 1775835418314.6045
+    },
+    "settlement\\script": {
+      "time": 1775835466615.2368,
+      "uuid": "c687ecc5-b3c3-42c8-a5dc-ea90c4ac5543"
+    },
+    "login\\script\\LoginController.ts.meta": {
+      "time": 1775835239920.8318
+    },
+    "login\\script\\LoginController.ts": {
+      "time": 1775908574671.5835,
+      "uuid": "e56ac4ef-5d77-478f-96e5-dc8006f78ad4"
+    },
+    "login\\scene\\LoginScene.scene.meta": {
+      "time": 1775835443617.8303
+    },
+    "login\\scene\\LoginScene.scene": {
+      "time": 1775908401608.0215,
+      "uuid": "db3458bb-16d7-4df1-90da-4891ebe25d16"
+    },
+    "settlement\\script\\SettlementController.ts.meta": {
+      "time": 1775835239922.8313
+    },
+    "settlement\\script\\SettlementController.ts": {
+      "time": 1775835510280.5383,
+      "uuid": "0b604167-26c5-48f9-987e-0c6d4d01d194"
+    },
+    "settlement\\scene\\SettlementScene.scene.meta": {
+      "time": 1775835479341.9214
+    },
+    "settlement\\scene\\SettlementScene.scene": {
+      "time": 1775867362175.8403,
+      "uuid": "8e51315a-6e07-49b5-86bd-8af43534223b"
+    },
+    "core\\model.meta": {
+      "time": 1775872804826.942
+    },
+    "core\\model\\GameState.ts.meta": {
+      "time": 1775872804829.632
+    },
+    "core\\model": {
+      "time": 1775872804822.044,
+      "uuid": "681fefe8-a619-4aa4-b0d5-6c9e9e375153"
+    },
+    "core\\model\\GameState.ts": {
+      "time": 1775872711874.3445,
+      "uuid": "00870a36-fc66-4a9e-8741-151d077f3112"
+    },
+    "ui.meta": {
+      "time": 1775887201932.6177
+    },
+    "ui": {
+      "time": 1775898387056.0156,
+      "uuid": "d10a0868-5aec-44a1-83ea-57730caa79b5"
+    },
+    "ui\\beimi-3.plist.meta": {
+      "time": 1775887337446.3516
+    },
+    "ui\\beimi-3.plist": {
+      "time": 1508719602000,
+      "uuid": "fff3046e-b611-4fcb-a6b2-e61ff03bf529"
+    },
+    "ui\\beimi-3.png.meta": {
+      "time": 1775887337335.0056
+    },
+    "ui\\beimi-3.png": {
+      "time": 1508719602000,
+      "uuid": "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d"
+    },
+    "login\\script\\BtnScale.ts.meta": {
+      "time": 1775889879230.218
+    },
+    "login\\script\\BtnScale.ts": {
+      "time": 1775889933076.1753,
+      "uuid": "a402396a-9425-4bf0-957a-e071068ac1dc"
+    },
+    "ui\\LOGO2.png.meta": {
+      "time": 1775896966960.5605
+    },
+    "ui\\LOGO2.png": {
+      "time": 1508719602000,
+      "uuid": "98c963a5-6861-4f6f-a48e-0c66ce09b98a"
+    },
+    "login\\prefab.meta": {
+      "time": 1775897607460.907
+    },
+    "login\\prefab": {
+      "time": 1775908394296.178,
+      "uuid": "2e81c0d6-4061-46de-83e3-341afa272426"
+    },
+    "login\\animations.meta": {
+      "time": 1775899205610.6055
+    },
+    "login\\animations": {
+      "time": 1775908370025.1272,
+      "uuid": "1d8a44d4-a306-4b34-b40d-e1069ef119d1"
+    },
+    "login\\animations\\anim_loading.anim.meta": {
+      "time": 1775908370031.916
+    },
+    "login\\animations\\anim_loading.anim": {
+      "time": 1775903539018.5132,
+      "uuid": "2a5a456a-6537-4152-aa0b-7dc700449ded"
+    },
+    "login\\prefab\\pf_loading.prefab.meta": {
+      "time": 1775908394304.7366
+    },
+    "login\\prefab\\pf_loading.prefab": {
+      "time": 1775908394301.3457,
+      "uuid": "6bb186a2-36e3-40b7-b619-ad2a6edf172e"
+    }
+  },
+  "missing": {}
+}

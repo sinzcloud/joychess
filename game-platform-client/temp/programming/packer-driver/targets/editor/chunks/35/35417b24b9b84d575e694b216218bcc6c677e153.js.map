@@ -1,0 +1,1 @@
+{"version":3,"sources":["file:///C:/Users/Administrator/Desktop/game-platform-client/assets/core/protocol/GameId.ts"],"names":["GameId","DDZ"],"mappings":";;;iBAAaA,M;;;;;;;;;;;;;wBAAAA,M,GAAN,MAAMA,MAAN,CAAa,E;;AAAPA,MAAAA,M,CACFC,G,GAAM,C","sourcesContent":["export class GameId {\n    static DDZ = 1;\n}\n"]}

@@ -1,0 +1,14 @@
+{
+    "systemInfo": {
+        "arch": "x64",
+        "cpu": "AMD Ryzen 7 5800H with Radeon Graphics         ",
+        "version": "Windows 11 Pro"
+    },
+    "sceneListMap": {
+        "4bf0edcb-f693-4c78-9481-abe3251f4845": "C:\\Users\\Administrator\\Desktop\\game-platform-client\\assets\\lobby\\scene\\LobbyScene.scene",
+        "e2d64252-13bb-4457-af33-32706f4144e8": "C:\\Users\\Administrator\\Desktop\\game-platform-client\\assets\\games\\ddz\\scene\\DdzScene.scene",
+        "db3458bb-16d7-4df1-90da-4891ebe25d16": "C:\\Users\\Administrator\\Desktop\\game-platform-client\\assets\\login\\scene\\LoginScene.scene",
+        "8e51315a-6e07-49b5-86bd-8af43534223b": "C:\\Users\\Administrator\\Desktop\\game-platform-client\\assets\\settlement\\scene\\SettlementScene.scene"
+    },
+    "deviceMd5": "217f5e64e3886cad7cc1163fa3ad38ae"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "game-platform-client",
+  "version": "1.0.0",
+  "description": "Cocos Creator 3.8.8 game platform client (Lobby + DDZ bundle)",
+  "private": true,
+  "creator": {
+    "version": "3.8.8"
+  },
+  "uuid": "57748fcc-7f07-4394-b10e-769d82f0506d"
+}

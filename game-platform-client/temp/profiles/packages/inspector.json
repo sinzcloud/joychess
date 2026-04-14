@@ -1,0 +1,18 @@
+{
+  "8097af9a-b3ad-4519-8b31-ad9d2afad9f4@6c48a": {
+    "texture": {
+      "mipfilter": "none"
+    }
+  },
+  "e93a03b8-9fd3-4c49-a6ee-dbec1e6c480d@6c48a": {
+    "texture": {
+      "mipfilter": "none"
+    }
+  },
+  "98c963a5-6861-4f6f-a48e-0c66ce09b98a@6c48a": {
+    "texture": {
+      "mipfilter": "none",
+      "wrapMode": "Clamp"
+    }
+  }
+}
